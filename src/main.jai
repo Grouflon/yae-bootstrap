@@ -120,7 +120,7 @@ main :: ()
     register_resources(*resources);
 
     // Init
-    yae_init(800, 600, "bootstrap");
+    yae_init(800, 600, "bootstrap", .EDITOR);
     init();
 
     // Loop
